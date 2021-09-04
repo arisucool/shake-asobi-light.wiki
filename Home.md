@@ -1,3 +1,3 @@
 # アソビステージについての調査
 
-[フルスクリーン](javascript:window.open(document.querySelector('iframe').src))
+<a href="javascript:window.open(document.querySelector('iframe').src);">フルスクリーンのブックマークレット</a>
